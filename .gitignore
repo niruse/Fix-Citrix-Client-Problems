@@ -45,3 +45,11 @@ binary_matches.txt
 citrix_dump.txt
 matches.txt
 resolution_matches.txt
+
+# Ruflo local secrets and runtime data
+.env
+.env.local
+.env.*.local
+.claude-flow/data/
+.claude-flow/logs/
+.claude-flow/sessions/
